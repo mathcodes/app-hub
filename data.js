@@ -86,12 +86,12 @@ window.APPS = [
     stack: ["Python", "FastAPI"], added: "2026-02-07",
   },
   {
-    id: "fretboard", name: "Fretboard Scale Visualizer", category: "music",
-    desc: "Scales, CAGED shapes and diatonic chords on guitar, bass and uke — plus a MIDI player that lights up each note on the neck.",
-    url: "https://guitar-resources-rouge.vercel.app",
+    id: "guitar-resources", name: "Guitar Resources", category: "music",
+    desc: "Music tools under one Tools menu: a fretboard scale visualizer (scales, CAGED, chords, MIDI player, instrument voices) and an interactive circle of fifths.",
+    url: "https://guitar-resources-git-nextjs-refactor-jonpchristie.vercel.app/",
     repo: "https://github.com/mathcodes/guitar_resources", private: true,
     host: "Vercel", status: "live",
-    stack: ["Web"], added: "2026-03-21",
+    stack: ["Next.js", "Motion", "Web Audio"], added: "2026-11-28",
   },
   {
     id: "pedalboard", name: "Pedalboard Designer", category: "music",
