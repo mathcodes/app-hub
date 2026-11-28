@@ -109,14 +109,6 @@ window.APPS = [
     host: "GitHub Pages", status: "live",
     stack: ["HTML"], added: "2026-07-10",
   },
-  {
-    id: "setlist", name: "Setlist Reference", category: "music",
-    desc: "Touch-friendly gig setlist site with chord progressions and a drag-and-drop set builder.",
-    url: null, repo: null, private: false,
-    host: null, status: "wip",
-    stack: ["HTML", "localStorage"], added: "2026-08-01",
-    note: "Pages deploy pending",
-  },
 
   // ── Productivity & AI Agents ────────────────────────────────
   {
