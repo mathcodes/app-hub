@@ -101,7 +101,7 @@ window.APPS = [
   },
   {
     id: "fretboard", name: "Fretboard Scale Visualizer", category: "music",
-    desc: "Scale notes on the fretboard across many tunings, keys and scale types.",
+    desc: "Scales, CAGED shapes and diatonic chords on guitar, bass and uke — plus a MIDI player that lights up each note on the neck.",
     url: "https://guitar-resources-rouge.vercel.app",
     repo: "https://github.com/mathcodes/guitar_resources", private: true,
     host: "Vercel", status: "live",
