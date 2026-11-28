@@ -80,7 +80,7 @@ window.APPS = [
   {
     id: "guitar-resources", name: "Guitar Resources", category: "music",
     desc: "Music tools under one Tools menu: a fretboard scale visualizer (scales, CAGED, chords, MIDI player, instrument voices) and an interactive circle of fifths.",
-    url: "https://guitar-resources-git-nextjs-refactor-jonpchristie.vercel.app/",
+    url: "https://guitar-resources-rouge.vercel.app/",
     repo: "https://github.com/mathcodes/guitar_resources", private: true,
     host: "Vercel", status: "live",
     stack: ["Next.js", "Motion", "Web Audio"], added: "2026-11-28",
