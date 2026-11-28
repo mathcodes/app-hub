@@ -78,20 +78,20 @@ window.APPS = [
 
   // ── Music & Guitar ───────────────────────────────────────────
   {
+    id: "guitar-resources", name: "Guitar Resources", category: "music",
+    desc: "Music tools under one Tools menu: a fretboard scale visualizer (scales, CAGED, chords, MIDI player, instrument voices) and an interactive circle of fifths.",
+    url: "https://guitar-resources-git-nextjs-refactor-jonpchristie.vercel.app/",
+    repo: "https://github.com/mathcodes/guitar_resources", private: true,
+    host: "Vercel", status: "live",
+    stack: ["Next.js", "Motion", "Web Audio"], added: "2026-11-28",
+  },
+  {
     id: "guitar-mastery-ai", name: "Guitar Mastery AI", category: "music",
     desc: "Multi-agent guitar platform — Jazz Teacher, Luthier & Historian, SQL Data Explorer, Dev/PM.",
     url: "https://guitar-mastery-ai.vercel.app",
     repo: "https://github.com/mathcodes/guitar-mastery-ai", private: false,
     host: "Vercel", status: "live",
     stack: ["Python", "FastAPI"], added: "2026-02-07",
-  },
-  {
-    id: "guitar-resources", name: "Guitar Resources", category: "music",
-    desc: "Music tools under one Tools menu: a fretboard scale visualizer (scales, CAGED, chords, MIDI player, instrument voices) and an interactive circle of fifths.",
-    url: "https://guitar-resources-rouge.vercel.app",
-    repo: "https://github.com/mathcodes/guitar_resources", private: true,
-    host: "Vercel", status: "live",
-    stack: ["Next.js", "Motion", "Web Audio"], added: "2026-11-28",
   },
   {
     id: "pedalboard", name: "Pedalboard Designer", category: "music",
@@ -102,7 +102,7 @@ window.APPS = [
     stack: ["JavaScript", "SVG"], added: "2026-08-01",
   },
   {
-    id: "quick-songs", name: "Quick Songs", category: "music",
+    id: "Songs and Setlists", name: "Quick Songs", category: "music",
     desc: "Song and chord reference for live sets.",
     url: "https://mathcodes.github.io/quick_songs/",
     repo: "https://github.com/mathcodes/quick_songs", private: false,
@@ -112,15 +112,6 @@ window.APPS = [
 
   // ── Productivity & AI Agents ────────────────────────────────
   {
-    id: "day-by-datum", name: "day_by_datum", category: "ai",
-    desc: "Personal accountability app — three daily checkpoints with email check-ins and Done/Missed buttons.",
-    url: "https://day-by-datum.vercel.app",
-    repo: "https://github.com/mathcodes/day_by_datum", private: false,
-    host: "Vercel", status: "live",
-    stack: ["Vercel", "Resend", "Webhooks"], added: "2026-09-26",
-    note: "Also datavita.me (jon branch)",
-  },
-  {
     id: "taskhub", name: "TaskHub", category: "ai",
     desc: "Multi-agent operations hub for tasks and workflows.",
     url: "https://taskhub-blue-seven.vercel.app",
@@ -128,22 +119,6 @@ window.APPS = [
     host: "Vercel", status: "live",
     stack: ["TypeScript", "Agents"], added: "2026-10-24",
   },
-  {
-    id: "agent-ops-sandbox", name: "Agent Ops Sandbox", category: "ai",
-    desc: "Sandbox repo for agentic repo operations.",
-    url: null,
-    repo: "https://github.com/mathcodes/agent-ops-sandbox", private: false,
-    host: null, status: "repo",
-    stack: ["Agents"], added: "2026-10-03",
-  },
-  {
-    id: "repo-manager", name: "repo_manager", category: "ai",
-    desc: "Agentic GitHub manager — coder, reviewer and deploy-to-Vercel agents.",
-    url: null, repo: null, private: false,
-    host: null, status: "wip",
-    stack: ["Agents", "GitHub", "Vercel"], added: "2026-10-03",
-  },
-
   // ── Explore & Lifestyle ─────────────────────────────────────
   {
     id: "forage-finder", name: "Forage Finder", category: "life",
