@@ -75,20 +75,6 @@ window.APPS = [
     host: "GitHub Pages", status: "live",
     stack: ["JavaScript"], added: "2026-09-01",
   },
-  {
-    id: "bank-shot", name: "Bank Shot Visualizer", category: "pool",
-    desc: "React physics sim for bank shots — english, draw, follow and pocket detection.",
-    url: null, repo: null, private: false,
-    host: null, status: "wip",
-    stack: ["React", "Physics"], added: "2026-08-01",
-  },
-  {
-    id: "tourney-finder", name: "Pool Tourney Finder", category: "pool",
-    desc: "Find upcoming tournaments within a driving radius from AZBilliards, FargoRate and user entries.",
-    url: null, repo: null, private: false,
-    host: null, status: "wip",
-    stack: ["FastAPI", "SQLite", "Azure Functions"], added: "2026-08-28",
-  },
 
   // ── Music & Guitar ───────────────────────────────────────────
   {
@@ -157,14 +143,6 @@ window.APPS = [
     repo: "https://github.com/mathcodes/agent-ops-sandbox", private: false,
     host: null, status: "repo",
     stack: ["Agents"], added: "2026-10-03",
-  },
-  {
-    id: "mvc-agent", name: "MVC Agent", category: "ai",
-    desc: "ASP.NET Core MVC app that sends a prompt to a chat completions API and renders the response.",
-    url: null,
-    repo: "https://github.com/mathcodes/mvc_agent", private: false,
-    host: null, status: "repo",
-    stack: ["C#", ".NET", "MVC"], added: "2026-10-02",
   },
   {
     id: "repo-manager", name: "repo_manager", category: "ai",
