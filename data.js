@@ -32,7 +32,7 @@ window.APPS = [
     url: "https://apa-stats-liard.vercel.app/",
     repo: "https://github.com/mathcodes/apa-stats", private: true,
     host: "Vercel", status: "live",
-    stack: ["Next.js", "Neon Postgres", "Drizzle", "Claude"], added: "2026-11-01",
+    stack: ["Next.js", "Neon Postgres", "Drizzle"], added: "2026-11-01",
     note: "Password sign-in",
   },
   {
@@ -83,7 +83,7 @@ window.APPS = [
     url: "https://guitar-mastery-ai.vercel.app",
     repo: "https://github.com/mathcodes/guitar-mastery-ai", private: false,
     host: "Vercel", status: "live",
-    stack: ["Python", "FastAPI", "Claude"], added: "2026-02-07",
+    stack: ["Python", "FastAPI"], added: "2026-02-07",
   },
   {
     id: "fretboard", name: "Fretboard Scale Visualizer", category: "music",
@@ -156,10 +156,10 @@ window.APPS = [
   {
     id: "offramp", name: "OffRamp", category: "life",
     desc: "Car buying and selling — Claude agents search CarGurus, Autotrader, dealers and more by your criteria, ZIP and radius, then dedupe and filter the results.",
-    url: null,
+    url: "https://offramp-jade.vercel.app/",
     repo: "https://github.com/mathcodes/OffRamp", private: false,
-    host: null, status: "repo",
-    stack: ["Next.js", "TypeScript", "Claude"], added: "2026-10-27",
+    host: "Vercel", status: "repo",
+    stack: ["Next.js", "TypeScript"], added: "2026-10-27",
     note: "Buy side built; sell / trade-in coming",
   },
 
