@@ -14,6 +14,11 @@ A single page that links to every app and repo I've built, grouped by category.
 - Dark and light themes; keyboard shortcuts `/` search, `Esc` clear, `T` theme
 - The filter state is saved in the URL hash, so a link reproduces the same view (e.g. `#cat=pool&status=live`)
 
+  <img width="400"  alt="Google Chrome 2026-11-29 02 23 55" src="https://github.com/user-attachments/assets/90acb368-c318-41c1-a4c1-911b6147149e" />
+  <img width="400"  alt="Google Chrome 2026-11-29 02 23 33" src="https://github.com/user-attachments/assets/9cf31112-e57a-455d-8b58-76742fa40cbf" />
+
+
+ 
 ## Adding a project
 
 Add an entry to `data.js`:
