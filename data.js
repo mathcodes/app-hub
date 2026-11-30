@@ -150,7 +150,7 @@ window.APPS = [
   {
     id: "contentfordevelopers", name: "Content for Developers", category: "pro",
     desc: "Open-source LeetCode solution bank with diagrams, GIFs and notes to understand each problem.",
-    url: null,
+    url: "contentfordevelopers",
     repo: "https://github.com/mathcodes/contentfordevelopers", private: false,
     host: null, status: "repo",
     stack: ["JavaScript", "Open Source"], added: "2022-05-27",
